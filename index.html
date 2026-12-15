@@ -2029,8 +2029,10 @@ body {
     const q = (document.getElementById('sales-search').value || '').trim().toLowerCase();
     const rows = document.querySelectorAll('#history-tbody tr');
     rows.forEach(tr => {
-      const resNo = (tr.querySelector('td')?.textContent || '').toLowerCase();
-      tr.style.display = (!q || resNo.includes(q)) ? '' : 'none';
+      const cells = tr.querySelectorAll('td');
+      // Res No (0), Agent (2), Guest (3), Hotel (4) — service সারিতে 3=বিবরণ, 4=Supplier
+      const text = [0, 2, 3, 4].map(i => (cells[i]?.textContent || '')).join(' ').toLowerCase();
+      tr.style.display = (!q || text.includes(q)) ? '' : 'none';
     });
   }
 </script>
@@ -2049,7 +2051,7 @@ body {
       </div>
       <!-- Search -->
       <div style="margin-bottom:12px;">
-        <input type="text" id="sales-search" placeholder="🔍 Res No দিয়ে সার্চ করুন... (e.g. RES-501)"
+        <input type="text" id="sales-search" placeholder="🔍 Res No, Guest, Agent বা Hotel দিয়ে সার্চ করুন..."
           oninput="filterSales()"
           style="width:100%;padding:9px 12px;border:1.5px solid #ccc;border-radius:6px;font-size:13px;font-family:Arial;outline:none;box-sizing:border-box;"/>
       </div>
