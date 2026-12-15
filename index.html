@@ -642,8 +642,8 @@ body {
         </div>
       </div>
       <input type="number" id="f-person1" placeholder="2" min="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 4px;border:1.5px solid #ccc;border-radius:4px;width:100%;text-align:center;"/>
-      <input type="number" id="f-rate1" placeholder="575" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 6px;border:1.5px solid #ccc;border-radius:4px;width:100%;"/>
-      <input type="number" id="f-cost1" placeholder="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 6px;border:1.5px solid #f0c060;border-radius:4px;width:100%;background:#fff8e8;color:#c47800;font-weight:700;"/>
+      <input type="text" inputmode="decimal" id="f-rate1" placeholder="575" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 6px;border:1.5px solid #ccc;border-radius:4px;width:100%;"/>
+      <input type="text" inputmode="decimal" id="f-cost1" placeholder="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 6px;border:1.5px solid #f0c060;border-radius:4px;width:100%;background:#fff8e8;color:#c47800;font-weight:700;"/>
       <select id="f-meal1" style="font-family:Arial;font-size:13px;padding:7px 4px;border:1.5px solid #ccc;border-radius:4px;width:100%;">
         <option value="BB">BB</option><option value="HB">HB</option><option value="FB">FB</option><option value="RO">RO</option><option value="AI">AI</option><option value="Suhoor">Suhoor</option><option value="Iftar">Iftar</option>
       </select>
@@ -660,8 +660,8 @@ body {
         </div>
       </div>
       <input type="number" id="f-person2" placeholder="0" min="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 4px;border:1.5px solid #e0e0e0;border-radius:4px;width:100%;background:#fafafa;text-align:center;"/>
-      <input type="number" id="f-rate2" placeholder="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 6px;border:1.5px solid #e0e0e0;border-radius:4px;width:100%;background:#fafafa;"/>
-      <input type="number" id="f-cost2" placeholder="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 6px;border:1.5px solid #f0c060;border-radius:4px;width:100%;background:#fff8e8;color:#c47800;font-weight:700;"/>
+      <input type="text" inputmode="decimal" id="f-rate2" placeholder="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 6px;border:1.5px solid #e0e0e0;border-radius:4px;width:100%;background:#fafafa;"/>
+      <input type="text" inputmode="decimal" id="f-cost2" placeholder="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 6px;border:1.5px solid #f0c060;border-radius:4px;width:100%;background:#fff8e8;color:#c47800;font-weight:700;"/>
       <select id="f-meal2" style="font-family:Arial;font-size:13px;padding:7px 4px;border:1.5px solid #e0e0e0;border-radius:4px;width:100%;background:#fafafa;">
         <option value="BB">BB</option><option value="HB">HB</option><option value="FB">FB</option><option value="RO">RO</option><option value="AI">AI</option><option value="Suhoor">Suhoor</option><option value="Iftar">Iftar</option>
       </select>
@@ -678,8 +678,8 @@ body {
         </div>
       </div>
       <input type="number" id="f-person3" placeholder="0" min="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 4px;border:1.5px solid #e0e0e0;border-radius:4px;width:100%;background:#fafafa;text-align:center;"/>
-      <input type="number" id="f-rate3" placeholder="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 6px;border:1.5px solid #e0e0e0;border-radius:4px;width:100%;background:#fafafa;"/>
-      <input type="number" id="f-cost3" placeholder="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 6px;border:1.5px solid #f0c060;border-radius:4px;width:100%;background:#fff8e8;color:#c47800;font-weight:700;"/>
+      <input type="text" inputmode="decimal" id="f-rate3" placeholder="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 6px;border:1.5px solid #e0e0e0;border-radius:4px;width:100%;background:#fafafa;"/>
+      <input type="text" inputmode="decimal" id="f-cost3" placeholder="0" oninput="calcTotal()" style="font-family:Arial;font-size:13px;padding:7px 6px;border:1.5px solid #f0c060;border-radius:4px;width:100%;background:#fff8e8;color:#c47800;font-weight:700;"/>
       <select id="f-meal3" style="font-family:Arial;font-size:13px;padding:7px 4px;border:1.5px solid #e0e0e0;border-radius:4px;width:100%;background:#fafafa;">
         <option value="BB">BB</option><option value="HB">HB</option><option value="FB">FB</option><option value="RO">RO</option><option value="AI">AI</option><option value="Suhoor">Suhoor</option><option value="Iftar">Iftar</option>
       </select>
@@ -692,7 +692,7 @@ body {
     <h3>💰 Payment</h3>
     <div class="fg fg3">
       <div class="f"><label>Total Net Value (SAR) — অটো</label><input type="number" id="f-total" placeholder="0" readonly style="background:#e8f4e8;font-weight:700;color:#1a6b1a;"/></div>
-      <div class="f"><label>Paid (SAR)</label><input type="number" id="f-paid" placeholder="0" oninput="calcDue()"/></div>
+      <div class="f"><label>Paid (SAR)</label><input type="text" inputmode="decimal" id="f-paid" placeholder="0" oninput="calcDue()"/></div>
       <div class="f"><label>Due (SAR) — অটো</label><input type="number" id="f-due" placeholder="0" tabindex="-1" style="background:#fdecea;font-weight:700;color:#cc0000;pointer-events:none;"/></div>
     </div>
     <div class="fg fg3" style="margin-top:10px">
@@ -773,9 +773,9 @@ body {
         </div>
       </div>
       <div class="f span2"><label>Description</label><input type="text" id="svc-desc" placeholder="e.g. Transport, Visa, Guide"/></div>
-      <div class="f"><label>Amount (SAR)</label><input type="number" id="svc-amount" placeholder="0" oninput="calcSvcDue()"/></div>
-      <div class="f"><label>Cost (SAR)</label><input type="number" id="svc-cost" placeholder="0 (optional)"/></div>
-      <div class="f"><label>Paid (SAR)</label><input type="number" id="svc-paid-amt" placeholder="0" oninput="calcSvcDue()"/></div>
+      <div class="f"><label>Amount (SAR)</label><input type="text" inputmode="decimal" id="svc-amount" placeholder="0" oninput="calcSvcDue()"/></div>
+      <div class="f"><label>Cost (SAR)</label><input type="text" inputmode="decimal" id="svc-cost" placeholder="0 (optional)"/></div>
+      <div class="f"><label>Paid (SAR)</label><input type="text" inputmode="decimal" id="svc-paid-amt" placeholder="0" oninput="calcSvcDue()"/></div>
       <div class="f"><label>Due (SAR) — অটো</label><input type="number" id="svc-due-amt" readonly style="background:#fdecea;font-weight:700;color:#cc0000;"/></div>
       <div class="f"><label>Notes</label><input type="text" id="svc-notes" placeholder="Optional"/></div>
     </div>
@@ -1003,6 +1003,40 @@ body {
 </div>
 
 <script>
+  // ── নিরাপত্তা ও অঙ্ক পড়ার helper ──
+  function escHtml(v) {
+    return String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+  // Inline onclick-এর ভেতরে নিরাপদ string argument (JSON + HTML attribute escape)
+  function jsArg(v) { return escHtml(JSON.stringify(String(v ?? ''))); }
+  // "1,000" / "1,000.50" ঠিকমতো পড়া; খালি/ভুল হলে NaN
+  function parseAmount(v) {
+    if (typeof v === 'number') return Number.isFinite(v) ? v : NaN;
+    const t = String(v ?? '').trim().replace(/,/g, '');
+    return t === '' ? NaN : parseFloat(t);
+  }
+  function amountOrZero(v) {
+    const n = parseAmount(v);
+    return Number.isFinite(n) ? n : 0;
+  }
+  function cleanAmount(v) { return String(v ?? '').trim().replace(/,/g, ''); }
+  // fields: [{label, value}] — ভুল/ঋণাত্মক অঙ্ক থাকলে alert দিয়ে false
+  function validateNonNegativeAmounts(fields) {
+    for (const f of fields) {
+      const raw = String(f.value ?? '').trim();
+      if (raw === '') continue;
+      const n = parseAmount(raw);
+      if (!Number.isFinite(n)) { alert('⚠️ ' + f.label + '-এ সঠিক অঙ্ক দিন।'); return false; }
+      if (n < 0) { alert('⚠️ ' + f.label + ' ঋণাত্মক হতে পারবে না।'); return false; }
+    }
+    return true;
+  }
+  function confirmPaidNotOverTotal(total, paid) {
+    if (paid > total) {
+      return confirm('⚠️ Paid (' + paid.toLocaleString() + ') Total (' + total.toLocaleString() + ')-এর চেয়ে বেশি। তবুও সেভ করবেন?');
+    }
+    return true;
+  }
   // ── AUTO RES NO (localStorage) ──
   var RES_START = 500; // counter শুরু হবে RES-500 থেকে
   function getNextResNo() {
@@ -1084,7 +1118,7 @@ body {
     const val = document.querySelector('input[name="conf-type"]:checked').value;
     // Live update on voucher
     const el = document.getElementById('v-conf-title');
-    if (el) el.innerHTML = val.replace('  ', '&nbsp;&nbsp;');
+    if (el) el.innerHTML = escHtml(val).replace('  ', '&nbsp;&nbsp;');
     // Style change
     el.style.color = val.includes('Tentative') ? '#c47800' : '#000';
   }
@@ -1134,12 +1168,12 @@ body {
 
   // Step 2: Total = sum of (QTY × Rate × Nights) for all 3 rows
   function calcTotal() {
-    const nights = parseFloat(document.getElementById('f-nights').value) || 0;
+    const nights = amountOrZero(document.getElementById('f-nights').value) || 0;
     let total = 0, totalCost = 0;
     for (let i = 1; i <= 3; i++) {
-      const qty  = parseFloat(document.getElementById('f-qty'+i).value)  || 0;
-      const rate = parseFloat(document.getElementById('f-rate'+i).value) || 0;
-      const cost = parseFloat(document.getElementById('f-cost'+i).value) || 0;
+      const qty  = amountOrZero(document.getElementById('f-qty'+i).value)  || 0;
+      const rate = amountOrZero(document.getElementById('f-rate'+i).value) || 0;
+      const cost = amountOrZero(document.getElementById('f-cost'+i).value) || 0;
       total     += qty * rate * nights;
       totalCost += qty * cost * nights;
     }
@@ -1150,8 +1184,8 @@ body {
 
   // Step 3: Due = Total - Paid (hotel only)
   function calcDue() {
-    const t = parseFloat(document.getElementById('f-total').value) || 0;
-    const p = parseFloat(document.getElementById('f-paid').value)  || 0;
+    const t = amountOrZero(document.getElementById('f-total').value) || 0;
+    const p = amountOrZero(document.getElementById('f-paid').value)  || 0;
     const due = t - p;
     const dueEl = document.getElementById('f-due');
     dueEl.value = due;
@@ -1286,7 +1320,7 @@ body {
     // Confirmation type
     const confVal = document.querySelector('input[name="conf-type"]:checked').value;
     const confEl  = document.getElementById('v-conf-title');
-    confEl.innerHTML  = confVal.replace('  ', '&nbsp;&nbsp;');
+    confEl.innerHTML  = escHtml(confVal).replace('  ', '&nbsp;&nbsp;');
     confEl.style.color = confVal.includes('Tentative') ? '#c47800' : '#000';
     s('v-resno',     g('f-resno'));
     s('v-hotel',     g('f-hotel'));
@@ -1319,14 +1353,14 @@ body {
       const meal = document.getElementById('f-meal'+i).value;
 
       // Show row if qty is filled and > 0
-      if (qty !== '' && parseInt(qty) > 0) {
+      if (qty !== '' && amountOrZero(qty) > 0) {
         rowCount++;
         const tr = document.createElement('tr');
         tr.innerHTML =
-          '<td>' + qty + '</td>' +
-          '<td>' + (type || '') + '</td>' +
-          '<td>' + (rate ? rate : '') + '</td>' +
-          '<td>' + meal + '</td>';
+          '<td>' + escHtml(qty) + '</td>' +
+          '<td>' + escHtml(type || '') + '</td>' +
+          '<td>' + escHtml(rate ? rate : '') + '</td>' +
+          '<td>' + escHtml(meal) + '</td>';
         tbody.appendChild(tr);
       }
     }
@@ -1370,7 +1404,7 @@ body {
       const qty  = (g('f-qty'+i) || '').trim();
       const type = (g('f-roomtype'+i) || '').trim();
       const meal = g('f-meal'+i);
-      if (qty !== '' && parseInt(qty) > 0) {
+      if (qty !== '' && amountOrZero(qty) > 0) {
         let part = qty + (type ? ' ' + type : '') + (meal ? ' ' + meal : '');
         roomText += (roomText ? ' / ' : '') + part;
       }
@@ -1411,7 +1445,7 @@ body {
     var _gRes  = ((document.getElementById('f-resno')||{}).value || 'Voucher');
     var _gAgt  = ((document.getElementById('f-to')||{}).value || '').trim();
     var _gTitle= (_gRes + (_gAgt?' - '+_gAgt:'')).replace(/[<>&]/g,' ').replace(/\//g,'-');
-    var html = '<!DOCTYPE html><html><head><meta charset="utf-8"><title>' + _gTitle + '</title>' +
+    var html = '<!DOCTYPE html><html><head><meta charset="utf-8"><title>' + escHtml(_gTitle) + '</title>' +
                '<style>' + GUEST_PRINT_CSS + '</style></head><body class="gv-print-scope">' +
                node.innerHTML + '</body></html>';
     // Remove any leftover frame from a previous run
@@ -1712,9 +1746,9 @@ body {
     styleTag.textContent = 'table{width:100%;border-collapse:collapse;font-size:10px}thead tr{background:#1a3a6b;color:#fff}th,td{padding:5px 7px;border:1px solid #ddd}tfoot tr{background:#dde3ed;font-weight:700}button{display:none!important}';
     holder.appendChild(styleTag);
     holder.insertAdjacentHTML('beforeend',
-      (logoSrc ? '<img src="' + logoSrc + '" style="width:50px;display:block;margin:0 auto 6px;">' : '') +
+      (logoSrc ? '<img src="' + escHtml(logoSrc) + '" style="width:50px;display:block;margin:0 auto 6px;">' : '') +
       '<div style="text-align:center;font-size:15px;font-weight:700;color:#1a3a6b;margin-bottom:4px;">INSAF TRAVELS & HOTEL MANAGEMENT</div>' +
-      '<div style="text-align:center;font-size:11px;border-bottom:1.5px solid #333;padding-bottom:6px;margin-bottom:10px;">' + label + ' — ' + (name || '') + '&nbsp;|&nbsp;' + new Date().toLocaleDateString('en-GB') + '</div>'
+      '<div style="text-align:center;font-size:11px;border-bottom:1.5px solid #333;padding-bottom:6px;margin-bottom:10px;">' + escHtml(label) + ' — ' + escHtml(name || '') + '&nbsp;|&nbsp;' + new Date().toLocaleDateString('en-GB') + '</div>'
     );
     holder.appendChild(tableEl.cloneNode(true));
     holder.insertAdjacentHTML('beforeend',
@@ -1848,6 +1882,25 @@ body {
 
   // Save voucher
   async function saveVoucherToFirebase() {
+    const gv = id => document.getElementById(id)?.value?.trim() || '';
+    calcTotal();
+    const amountFields = [
+      {label:'Nights', value:gv('f-nights')},
+      {label:'Paid', value:gv('f-paid')}
+    ];
+    for (let i = 1; i <= 3; i++) {
+      amountFields.push(
+        {label:'Room ' + i + ' QTY', value:gv('f-qty'+i)},
+        {label:'Room ' + i + ' Person', value:gv('f-person'+i)},
+        {label:'Room ' + i + ' Rate', value:gv('f-rate'+i)},
+        {label:'Room ' + i + ' Cost', value:gv('f-cost'+i)}
+      );
+    }
+    if (!validateNonNegativeAmounts(amountFields)) return;
+    if (gv('f-arrival') && gv('f-departure') && gv('f-departure') < gv('f-arrival')) {
+      if (!confirm('⚠️ Departure Date, Arrival Date-এর আগে। তবুও সেভ করবেন?')) return;
+    }
+    if (!confirmPaidNotOverTotal(amountOrZero(gv('f-total')), amountOrZero(gv('f-paid')))) return;
     const btn = document.getElementById('save-fb-btn');
     btn.disabled = true; btn.textContent = '⏳ Loading...';
     try {
@@ -1865,14 +1918,14 @@ body {
         guest:     g('f-guest'),
         arrival:   g('f-arrival'),
         departure: g('f-departure'),
-        nights:    g('f-nights'),
-        room1: { qty: g('f-qty1'), type: g('f-roomtype1'), rate: g('f-rate1'), cost: g('f-cost1'), meal: g('f-meal1'), person: g('f-person1') },
-        room2: { qty: g('f-qty2'), type: g('f-roomtype2'), rate: g('f-rate2'), cost: g('f-cost2'), meal: g('f-meal2'), person: g('f-person2') },
-        room3: { qty: g('f-qty3'), type: g('f-roomtype3'), rate: g('f-rate3'), cost: g('f-cost3'), meal: g('f-meal3'), person: g('f-person3') },
-        total:     g('f-total'),
-        paid:      g('f-paid'),
-        due:       g('f-due'),
-        cost:      g('f-cost'),
+        nights:    cleanAmount(g('f-nights')),
+        room1: { qty: cleanAmount(g('f-qty1')), type: g('f-roomtype1'), rate: cleanAmount(g('f-rate1')), cost: cleanAmount(g('f-cost1')), meal: g('f-meal1'), person: cleanAmount(g('f-person1')) },
+        room2: { qty: cleanAmount(g('f-qty2')), type: g('f-roomtype2'), rate: cleanAmount(g('f-rate2')), cost: cleanAmount(g('f-cost2')), meal: g('f-meal2'), person: cleanAmount(g('f-person2')) },
+        room3: { qty: cleanAmount(g('f-qty3')), type: g('f-roomtype3'), rate: cleanAmount(g('f-rate3')), cost: cleanAmount(g('f-cost3')), meal: g('f-meal3'), person: cleanAmount(g('f-person3')) },
+        total:     cleanAmount(g('f-total')),
+        paid:      cleanAmount(g('f-paid')),
+        due:       cleanAmount(g('f-due')),
+        cost:      cleanAmount(g('f-cost')),
         supplier:  g('f-supplier'),
         supResNo:  g('f-sup-resno'),
         remarks:   g('f-remarks'),
@@ -1984,16 +2037,16 @@ body {
         const tr = document.createElement('tr');
         tr.style.cursor = 'pointer';
         tr.innerHTML =
-          `<td style="padding:6px 6px;color:#1a3a6b;font-weight:700;text-decoration:underline;white-space:nowrap;">${d.resNo||'–'}</td>` +
-          `<td style="padding:6px 6px;white-space:nowrap;">${d.date||'–'}</td>` +
-          `<td style="padding:6px 6px;">${d.to||'–'}</td>` +
-          `<td style="padding:6px 6px;">${d.guest||'–'}</td>` +
-          `<td style="padding:6px 6px;">${d.hotel||'–'}</td>` +
-          `<td style="padding:6px 6px;white-space:nowrap;font-size:10px;">${d.arrival||''}${d.departure ? ' – '+d.departure : ''}</td>` +
+          `<td style="padding:6px 6px;color:#1a3a6b;font-weight:700;text-decoration:underline;white-space:nowrap;">${escHtml(d.resNo||'–')}</td>` +
+          `<td style="padding:6px 6px;white-space:nowrap;">${escHtml(d.date||'–')}</td>` +
+          `<td style="padding:6px 6px;">${escHtml(d.to||'–')}</td>` +
+          `<td style="padding:6px 6px;">${escHtml(d.guest||'–')}</td>` +
+          `<td style="padding:6px 6px;">${escHtml(d.hotel||'–')}</td>` +
+          `<td style="padding:6px 6px;white-space:nowrap;font-size:10px;">${escHtml(d.arrival||'')}${d.departure ? ' – '+escHtml(d.departure) : ''}</td>` +
           `<td style="padding:6px 6px;color:#888;">—</td>` +
-          `<td style="padding:6px 6px;color:#888;font-size:10px;">${d.supplier||'—'}</td>` +
-          `<td style="padding:6px 6px;font-weight:700;color:#1a3a6b;text-align:right;white-space:nowrap;">SAR ${d.total||'0'}</td>` +
-          `<td style="padding:6px 6px;text-align:center;"><button onclick="deleteVoucher('${doc.id}','${d.resNo||''}',event)" style="background:#cc0000;color:#fff;border:none;padding:4px 8px;border-radius:4px;font-size:11px;cursor:pointer;">🗑</button></td>`;
+          `<td style="padding:6px 6px;color:#888;font-size:10px;">${escHtml(d.supplier||'—')}</td>` +
+          `<td style="padding:6px 6px;font-weight:700;color:#1a3a6b;text-align:right;white-space:nowrap;">SAR ${escHtml(d.total||'0')}</td>` +
+          `<td style="padding:6px 6px;text-align:center;"><button onclick="deleteVoucher(${jsArg(doc.id)},${jsArg(d.resNo||'')},event)" style="background:#cc0000;color:#fff;border:none;padding:4px 8px;border-radius:4px;font-size:11px;cursor:pointer;">🗑</button></td>`;
         tr.addEventListener('click', function(e) {
           if(e.target.tagName==='BUTTON') return;
           showTab('form');
@@ -2011,17 +2064,17 @@ body {
         tr.style.background = '#fff8f0';
         tr.style.cursor = 'default';
         tr.innerHTML =
-          `<td style="padding:6px 6px;color:#9c27b0;font-weight:700;white-space:nowrap;">${d.resNo||'–'}</td>` +
-          `<td style="padding:6px 6px;white-space:nowrap;">${d.date||'–'}</td>` +
-          `<td style="padding:6px 6px;">${d.agent||'–'}</td>` +
-          `<td colspan="4" style="padding:6px 6px;color:#c47800;font-weight:700;">${d.desc||'–'}</td>` +
-          `<td style="padding:6px 6px;font-size:10px;color:#888;">${d.supplier||'—'}</td>` +
-          `<td style="padding:6px 6px;font-weight:700;color:#9c27b0;text-align:right;white-space:nowrap;">SAR ${d.amount||'0'}</td>` +
-          `<td style="padding:6px 6px;text-align:center;"><button onclick="deleteService('${doc.id}',event)" style="background:#cc0000;color:#fff;border:none;padding:4px 8px;border-radius:4px;font-size:11px;cursor:pointer;">🗑</button></td>`;
+          `<td style="padding:6px 6px;color:#9c27b0;font-weight:700;white-space:nowrap;">${escHtml(d.resNo||'–')}</td>` +
+          `<td style="padding:6px 6px;white-space:nowrap;">${escHtml(d.date||'–')}</td>` +
+          `<td style="padding:6px 6px;">${escHtml(d.agent||'–')}</td>` +
+          `<td colspan="4" style="padding:6px 6px;color:#c47800;font-weight:700;">${escHtml(d.desc||'–')}</td>` +
+          `<td style="padding:6px 6px;font-size:10px;color:#888;">${escHtml(d.supplier||'—')}</td>` +
+          `<td style="padding:6px 6px;font-weight:700;color:#9c27b0;text-align:right;white-space:nowrap;">SAR ${escHtml(d.amount||'0')}</td>` +
+          `<td style="padding:6px 6px;text-align:center;"><button onclick="deleteService(${jsArg(doc.id)},event)" style="background:#cc0000;color:#fff;border:none;padding:4px 8px;border-radius:4px;font-size:11px;cursor:pointer;">🗑</button></td>`;
         tbody.appendChild(tr);
       });
     } catch(e) {
-      tbody.innerHTML = `<tr><td colspan="10" style="color:red;padding:12px;">Error: ${e.message}</td></tr>`;
+      tbody.innerHTML = `<tr><td colspan="10" style="color:red;padding:12px;">Error: ${escHtml(e.message)}</td></tr>`;
     }
   }
 
@@ -2165,7 +2218,7 @@ body {
         <h3 style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:#1a3a6b;border-bottom:2px solid #e87722;padding-bottom:7px;margin-bottom:12px;">💳 Add Payment</h3>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;">
           <div class="f"><label>Date</label><input type="date" id="ag-pay-date"/></div>
-          <div class="f"><label>Amount (SAR)</label><input type="number" id="ag-pay-amount" placeholder="0"/></div>
+          <div class="f"><label>Amount (SAR)</label><input type="text" inputmode="decimal" id="ag-pay-amount" placeholder="0"/></div>
           <div class="f" style="grid-column:span 2;"><label>Note</label><input type="text" id="ag-pay-note" placeholder="e.g. Bank transfer"/></div>
         </div>
         <button onclick="saveAgentPayment()" style="padding:10px 24px;background:#2d8a4e;color:#fff;border:none;border-radius:5px;font-size:13px;font-weight:700;cursor:pointer;">💾 Save Payment</button>
@@ -2317,7 +2370,7 @@ body {
         <h3 style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:#1a3a6b;border-bottom:2px solid #e87722;padding-bottom:7px;margin-bottom:12px;">💳 Add Payment</h3>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;">
           <div class="f"><label>Date</label><input type="date" id="sup-pay-date"/></div>
-          <div class="f"><label>Amount (SAR)</label><input type="number" id="sup-pay-amount" placeholder="0"/></div>
+          <div class="f"><label>Amount (SAR)</label><input type="text" inputmode="decimal" id="sup-pay-amount" placeholder="0"/></div>
           <div class="f" style="grid-column:span 2;"><label>Note</label><input type="text" id="sup-pay-note" placeholder="e.g. Bank transfer"/></div>
         </div>
         <button onclick="saveSupplierPayment()" style="padding:10px 24px;background:#2d8a4e;color:#fff;border:none;border-radius:5px;font-size:13px;font-weight:700;cursor:pointer;">💾 Save Payment</button>
@@ -2492,24 +2545,24 @@ function renderOverview() {
 
   _ovData.vouchers.forEach(d => {
     if(!_ovInRange(d.date)) return;
-    totalSales += parseFloat(d.total)||0;
-    totalCost  += parseFloat(d.cost)||0;
-    totalAgentPaid += parseFloat(d.paid)||0;
+    totalSales += amountOrZero(d.total)||0;
+    totalCost  += amountOrZero(d.cost)||0;
+    totalAgentPaid += amountOrZero(d.paid)||0;
     [d.room1, d.room2, d.room3].forEach(r => {
-      const qty = parseFloat(r?.qty)||0;
+      const qty = amountOrZero(r?.qty)||0;
       if(qty <= 0) return;
       totalRoom += qty;
-      totalGuest += parseFloat(r?.person)||0;
+      totalGuest += amountOrZero(r?.person)||0;
     });
   });
   _ovData.services.forEach(d => {
     if(!_ovInRange(d.date)) return;
-    totalSales += parseFloat(d.amount)||0;
-    totalCost  += parseFloat(d.cost)||0;
-    totalAgentPaid += parseFloat(d.paid)||0;
+    totalSales += amountOrZero(d.amount)||0;
+    totalCost  += amountOrZero(d.cost)||0;
+    totalAgentPaid += amountOrZero(d.paid)||0;
   });
-  _ovData.agentPayments.forEach(d => { if(_ovInRange(d.date)) totalAgentPaid += parseFloat(d.amount)||0; });
-  _ovData.supplierPayments.forEach(d => { if(_ovInRange(d.date)) totalSupPaid += parseFloat(d.amount)||0; });
+  _ovData.agentPayments.forEach(d => { if(_ovInRange(d.date)) totalAgentPaid += amountOrZero(d.amount)||0; });
+  _ovData.supplierPayments.forEach(d => { if(_ovInRange(d.date)) totalSupPaid += amountOrZero(d.amount)||0; });
 
   const profit   = totalSales - totalCost;
   const agentDue = totalSales - totalAgentPaid;
@@ -2553,11 +2606,11 @@ function renderRecent() {
   const items = [];
   _ovData.vouchers.forEach(d => {
     if(!_ovInRange(d.date)) return;
-    items.push({ name: d.to || d.guest || '—', amt: parseFloat(d.total)||0, date: d.date||'', ts: _ovTs(d), type: 'bk' });
+    items.push({ name: d.to || d.guest || '—', amt: amountOrZero(d.total)||0, date: d.date||'', ts: _ovTs(d), type: 'bk' });
   });
   _ovData.services.forEach(d => {
     if(!_ovInRange(d.date)) return;
-    items.push({ name: d.agent || d.desc || '—', amt: parseFloat(d.amount)||0, date: d.date||'', ts: _ovTs(d), type: 'sv' });
+    items.push({ name: d.agent || d.desc || '—', amt: amountOrZero(d.amount)||0, date: d.date||'', ts: _ovTs(d), type: 'sv' });
   });
   items.sort((a,b) => b.ts - a.ts);
 
@@ -2565,13 +2618,13 @@ function renderRecent() {
 
   if (top.length === 0) { wrap.innerHTML = '<div class="ov-recent-empty">কোনো বুকিং নেই</div>'; return; }
   const fmt = n => 'SAR ' + Math.round(n).toLocaleString();
-  const esc = s => String(s).replace(/[<>&]/g, c => ({'<':'&lt;','>':'&gt;','&':'&amp;'}[c]));
+  const esc = escHtml;
   const fmtDate = ds => { if(!ds) return '—'; const p = ds.split('-'); return p.length===3 ? p[2]+'/'+p[1]+'/'+p[0] : ds; };
   wrap.innerHTML = top.map(it =>
     '<div class="ov-rcard"><div class="rc-left">' +
     '<div class="rc-name">' + esc(it.name) +
       '<span class="rc-tag ' + it.type + '">' + (it.type==='bk'?'Booking':'Service') + '</span></div>' +
-    '<div class="rc-meta">' + fmtDate(it.date) + '</div></div>' +
+    '<div class="rc-meta">' + escHtml(fmtDate(it.date)) + '</div></div>' +
     '<div class="rc-amt">' + fmt(it.amt) + '</div></div>'
   ).join('');
 }
@@ -2678,7 +2731,7 @@ function goToVoucherFromAlert(docId) {
 }
 
 function ciaRenderCard(v) {
-  const isPending = !(v.supResNo && v.supResNo.trim());
+  const isPending = !String(v.supResNo || '').trim();
   const diff = ciaDayDiff(v.arrival);
   let dateLabel = ciaFmtDate(v.arrival);
   if (diff === 0) dateLabel = 'Today, ' + dateLabel;
@@ -2686,13 +2739,13 @@ function ciaRenderCard(v) {
   else dateLabel += ` (${diff} days left)`;
 
   return `
-    <div class="cia-card ${isPending ? 'is-pending' : 'is-sent'}" onclick="goToVoucherFromAlert('${v.id}')">
+    <div class="cia-card ${isPending ? 'is-pending' : 'is-sent'}" onclick="goToVoucherFromAlert(${jsArg(v.id)})">
       <div class="cia-card-top">
         <div>
-          <div class="cia-guest">${v.guest || '—'}</div>
-          <div class="cia-meta">${v.resNo || '—'} · ${v.agent || v.to || '—'}</div>
-          <div class="cia-hotel">🏨 ${v.hotel || '—'}</div>
-          <div class="cia-checkin">📅 Check-in: ${dateLabel}</div>
+          <div class="cia-guest">${escHtml(v.guest || '—')}</div>
+          <div class="cia-meta">${escHtml(v.resNo || '—')} · ${escHtml(v.agent || v.to || '—')}</div>
+          <div class="cia-hotel">🏨 ${escHtml(v.hotel || '—')}</div>
+          <div class="cia-checkin">📅 Check-in: ${escHtml(dateLabel)}</div>
         </div>
         <div class="cia-badge ${isPending ? 'pending' : 'sent'}">${isPending ? '⏳ Pending' : '✅ Confirmed'}</div>
       </div>
@@ -2702,7 +2755,7 @@ function ciaRenderCard(v) {
 
 function renderCheckinAlert() {
   const eligible = ciaGetEligible();
-  const isPendingFn = v => !(v.supResNo && v.supResNo.trim());
+  const isPendingFn = v => !String(v.supResNo || '').trim();
 
   const filtered = _ciaFilter === 'all' ? eligible
     : _ciaFilter === 'pending' ? eligible.filter(isPendingFn)
@@ -2773,14 +2826,14 @@ async function exportToPDF(btn) {
 
     snap.forEach(doc => {
       const d = doc.data();
-      const t  = parseFloat(d.total) || 0;
-      const c  = parseFloat(d.cost)  || 0;
+      const t  = amountOrZero(d.total) || 0;
+      const c  = amountOrZero(d.cost)  || 0;
       const pr = t - c;
       sumT += t; sumC += c; sumPr += pr;
 
       let roomLines = '';
       [d.room1, d.room2, d.room3].forEach(r => {
-        if (!r || !r.type || parseFloat(r.qty||0) === 0) return;
+        if (!r || !r.type || amountOrZero(r.qty||0) === 0) return;
         roomLines += (r.qty||'') + 'x ' + (r.type||'') +
           (r.meal ? ' | ' + r.meal : '') +
           (r.rate ? ' | SR ' + r.rate : '') + ' | ';
@@ -2790,14 +2843,14 @@ async function exportToPDF(btn) {
 
       rowsHTML +=
         '<tr>' +
-        '<td>' + (d.resNo||'–') + '</td>' +
-        '<td>' + (d.date||'–') + '</td>' +
-        '<td>' + (d.to||'–') + '</td>' +
-        '<td>' + (d.guest||'–') + '</td>' +
-        '<td>' + (d.hotel||'–') + '</td>' +
-        '<td>' + stay + '</td>' +
-        '<td style="vertical-align:top;">' + roomLines + '</td>' +
-        '<td style="font-size:10px;color:#555;">' + (d.supplier||'—') + '</td>' +
+        '<td>' + escHtml(d.resNo||'–') + '</td>' +
+        '<td>' + escHtml(d.date||'–') + '</td>' +
+        '<td>' + escHtml(d.to||'–') + '</td>' +
+        '<td>' + escHtml(d.guest||'–') + '</td>' +
+        '<td>' + escHtml(d.hotel||'–') + '</td>' +
+        '<td>' + escHtml(stay) + '</td>' +
+        '<td style="vertical-align:top;">' + escHtml(roomLines) + '</td>' +
+        '<td style="font-size:10px;color:#555;">' + escHtml(d.supplier||'—') + '</td>' +
         '<td style="text-align:right;">' + (t||'0') + '</td>' +
         '<td style="text-align:right;color:#c47800;">' + (c||'0') + '</td>' +
         '<td style="text-align:right;color:' + (pr < 0 ? '#cc0000' : '#2d8a4e') + ';font-weight:700;">' + pr.toLocaleString() + '</td>' +
@@ -2808,17 +2861,17 @@ async function exportToPDF(btn) {
     const svcSnap2 = await db.collection('services').orderBy('createdAt','desc').get();
     svcSnap2.forEach(doc => {
       const d = doc.data();
-      const amt = parseFloat(d.amount)||0;
-      const cst = parseFloat(d.cost)||0;
+      const amt = amountOrZero(d.amount)||0;
+      const cst = amountOrZero(d.cost)||0;
       const pr  = amt - cst;
       sumT += amt; sumC += cst; sumPr += pr;
       rowsHTML +=
         '<tr style="background:#fff8f0;">' +
-        '<td style="color:#9c27b0;font-weight:700;">' + (d.resNo||'–') + '</td>' +
-        '<td>' + (d.date||'–') + '</td>' +
-        '<td>' + (d.agent||'–') + '</td>' +
-        '<td colspan="4" style="color:#c47800;font-weight:700;">' + (d.desc||'–') + '</td>' +
-        '<td style="font-size:10px;color:#555;">' + (d.supplier||'—') + '</td>' +
+        '<td style="color:#9c27b0;font-weight:700;">' + escHtml(d.resNo||'–') + '</td>' +
+        '<td>' + escHtml(d.date||'–') + '</td>' +
+        '<td>' + escHtml(d.agent||'–') + '</td>' +
+        '<td colspan="4" style="color:#c47800;font-weight:700;">' + escHtml(d.desc||'–') + '</td>' +
+        '<td style="font-size:10px;color:#555;">' + escHtml(d.supplier||'—') + '</td>' +
         '<td style="text-align:right;">' + amt + '</td>' +
         '<td style="text-align:right;color:#c47800;">' + (cst||'0') + '</td>' +
         '<td style="text-align:right;color:' + (pr < 0 ? '#cc0000' : '#2d8a4e') + ';font-weight:700;">' + pr.toLocaleString() + '</td>' +
@@ -2855,7 +2908,7 @@ async function exportToPDF(btn) {
       '@media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}' +
       '</style></head><body>' +
       '<div class="hdr">' +
-      (logoSrc2 ? '<img src="' + logoSrc2 + '" style="width:60px;height:auto;display:block;margin:0 auto 6px;" />' : '') +
+      (logoSrc2 ? '<img src="' + escHtml(logoSrc2) + '" style="width:60px;height:auto;display:block;margin:0 auto 6px;" />' : '') +
       '<div class="co">INSAF TRAVELS &amp; HOTEL MANAGEMENT</div>' +
       '<div class="sub">All Vouchers — ' + new Date().toLocaleDateString('en-GB') + '</div>' +
       '</div>' +
@@ -2927,8 +2980,8 @@ async function initSvcResNo() {
 }
 
 function calcSvcDue() {
-  const amt = parseFloat(document.getElementById('svc-amount').value)||0;
-  const pd  = parseFloat(document.getElementById('svc-paid-amt').value)||0;
+  const amt = amountOrZero(document.getElementById('svc-amount').value)||0;
+  const pd  = amountOrZero(document.getElementById('svc-paid-amt').value)||0;
   const due = amt - pd;
   const el  = document.getElementById('svc-due-amt');
   el.value  = due;
@@ -2945,15 +2998,23 @@ async function saveServiceEntry() {
   const amt   = document.getElementById('svc-amount').value.trim();
   const cost  = document.getElementById('svc-cost').value.trim();
   const pd    = document.getElementById('svc-paid-amt').value.trim();
-  const due   = document.getElementById('svc-due-amt').value.trim();
+  let due   = document.getElementById('svc-due-amt').value.trim();
   const notes = document.getElementById('svc-notes').value.trim();
   if (!desc) { alert('Description দিন!'); return; }
+  if (!validateNonNegativeAmounts([
+    {label:'Amount', value:amt},
+    {label:'Cost', value:cost},
+    {label:'Paid', value:pd}
+  ])) return;
+  calcSvcDue();
+  due = document.getElementById('svc-due-amt').value.trim();
+  if (!confirmPaidNotOverTotal(amountOrZero(amt), amountOrZero(pd))) return;
   const _svcBtn = document.querySelector('[onclick="saveServiceEntry()"]');
   if (_svcBtn) { if (_svcBtn.disabled) return; _svcBtn.disabled = true; _svcBtn.textContent = '⏳ Saving...'; }
   try {
     await loadFirebase();
     const db = firebase.firestore();
-    const data = {resNo, date, agent, supplier: sup, desc, amount: amt, cost, paid: pd, due, notes};
+    const data = {resNo, date, agent, supplier: sup, desc, amount: cleanAmount(amt), cost: cleanAmount(cost), paid: cleanAmount(pd), due: cleanAmount(due), notes};
     if (_editingSvcId) {
       await db.collection('services').doc(_editingSvcId).update(data);
       _editingSvcId = null;
@@ -3001,7 +3062,7 @@ async function loadServiceHistory() {
     tbody.innerHTML = '';
     snap.forEach(doc => {
       const d = doc.data();
-      const due = parseFloat(d.due)||0;
+      const due = amountOrZero(d.due)||0;
       const dueColor = due>0?'#cc0000':due<0?'#e87722':'#2d8a4e';
       const tr = document.createElement('tr');
       tr.style.cursor = 'pointer';
@@ -3023,18 +3084,18 @@ async function loadServiceHistory() {
         showTab('svc'); window.scrollTo(0,0);
       });
       tr.innerHTML =
-        `<td style="padding:7px 8px;border:1px solid #ddd;color:#9c27b0;font-weight:700;">${d.resNo||'–'}</td>` +
-        `<td style="padding:7px 8px;border:1px solid #ddd;">${d.date||'–'}</td>` +
-        `<td style="padding:7px 8px;border:1px solid #ddd;">${d.agent||'–'}</td>` +
-        `<td style="padding:7px 8px;border:1px solid #ddd;color:#c47800;font-weight:700;">${d.desc||'–'}</td>` +
-        `<td style="padding:7px 8px;border:1px solid #ddd;text-align:right;">${parseFloat(d.amount||0).toLocaleString()}</td>` +
-        `<td style="padding:7px 8px;border:1px solid #ddd;text-align:right;color:#2d8a4e;">${parseFloat(d.paid||0).toLocaleString()}</td>` +
+        `<td style="padding:7px 8px;border:1px solid #ddd;color:#9c27b0;font-weight:700;">${escHtml(d.resNo||'–')}</td>` +
+        `<td style="padding:7px 8px;border:1px solid #ddd;">${escHtml(d.date||'–')}</td>` +
+        `<td style="padding:7px 8px;border:1px solid #ddd;">${escHtml(d.agent||'–')}</td>` +
+        `<td style="padding:7px 8px;border:1px solid #ddd;color:#c47800;font-weight:700;">${escHtml(d.desc||'–')}</td>` +
+        `<td style="padding:7px 8px;border:1px solid #ddd;text-align:right;">${amountOrZero(d.amount||0).toLocaleString()}</td>` +
+        `<td style="padding:7px 8px;border:1px solid #ddd;text-align:right;color:#2d8a4e;">${amountOrZero(d.paid||0).toLocaleString()}</td>` +
         `<td style="padding:7px 8px;border:1px solid #ddd;text-align:right;color:${dueColor};font-weight:700;">${due.toLocaleString()}</td>` +
-        `<td style="padding:7px 8px;border:1px solid #ddd;text-align:center;"><button onclick="deleteService('${doc.id}',event)" style="background:#cc0000;color:#fff;border:none;padding:4px 10px;border-radius:4px;font-size:11px;cursor:pointer;">🗑</button></td>`;
+        `<td style="padding:7px 8px;border:1px solid #ddd;text-align:center;"><button onclick="deleteService(${jsArg(doc.id)},event)" style="background:#cc0000;color:#fff;border:none;padding:4px 10px;border-radius:4px;font-size:11px;cursor:pointer;">🗑</button></td>`;
       tbody.appendChild(tr);
     });
   } catch(e) {
-    tbody.innerHTML = `<tr><td colspan="8" style="color:red;padding:12px;">Error: ${e.message}</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="8" style="color:red;padding:12px;">Error: ${escHtml(e.message)}</td></tr>`;
   }
 }
 
@@ -3071,7 +3132,7 @@ async function deleteService(docId, event) {
 
 // ══ AGENTS & SUPPLIERS ══
 
-var _currentAgentId=null,_currentAgentName=null,_currentSupId=null,_currentSupName=null;
+var _currentAgentId=null,_currentAgentName=null,_currentAgentData=null,_currentSupId=null,_currentSupName=null,_currentSupData=null;
 var _editingSvcId=null;
 
 function showAgentSubtab(tab){
@@ -3221,7 +3282,7 @@ function autoFillPerson(idx){
   if(!typeInp || !personInp) return;
   const perRoom = personFromRoomType(typeInp.value);
   if(perRoom !== null){
-    const qty = parseFloat(qtyInp?.value) || 0;
+    const qty = amountOrZero(qtyInp?.value) || 0;
     personInp.value = perRoom * qty;
   }
   calcTotal();
@@ -3291,17 +3352,17 @@ async function loadAgents(){
       card.className='ag-card';
       card.setAttribute('data-name',(d.name||'').toLowerCase());
       card.style.cssText='padding:12px 14px;border:1px solid #ddd;border-radius:6px;margin-bottom:8px;cursor:pointer;background:#f9f9f9;';
-      card.innerHTML='<div style="font-size:13px;font-weight:700;color:#1a3a6b;">'+d.name+'</div><div style="font-size:11px;color:#888;margin-top:2px;">'+(d.contact||'')+(d.phone?' · '+d.phone:'')+(d.country?' · '+d.country:'')+'</div>';
+      card.innerHTML='<div style="font-size:13px;font-weight:700;color:#1a3a6b;">'+escHtml(d.name||'')+'</div><div style="font-size:11px;color:#888;margin-top:2px;">'+escHtml(d.contact||'')+(d.phone?' · '+escHtml(d.phone):'')+(d.country?' · '+escHtml(d.country):'')+'</div>';
       card.addEventListener('click',()=>openAgentProfile(doc.id,d));
       card.addEventListener('mouseover',()=>card.style.background='#eef2fb');
       card.addEventListener('mouseout',()=>card.style.background='#f9f9f9');
       list.appendChild(card);
     });
-  }catch(e){list.innerHTML='<div style="color:red;padding:12px;">Error: '+e.message+'</div>';}
+  }catch(e){list.innerHTML='<div style="color:red;padding:12px;">Error: '+escHtml(e.message)+'</div>';}
 }
 
 function openAgentProfile(docId,d){
-  _currentAgentId=docId;_currentAgentName=d.name;
+  _currentAgentId=docId;_currentAgentName=d.name;_currentAgentData=d;
   document.getElementById('ag-profile-name').textContent=d.name;
   document.getElementById('ag-profile-info').textContent=(d.contact||'')+(d.phone?' · '+d.phone:'')+(d.country?' · '+d.country:'')+(d.notes?' | '+d.notes:'');
   document.getElementById('ag-edit-form').style.display='none';
@@ -3311,7 +3372,12 @@ function openAgentProfile(docId,d){
   navPush({type:'agentProfile', docId:docId, data:d});
 }
 function editAgentProfile(){
-  document.getElementById('ag-edit-name').value=document.getElementById('ag-profile-name').textContent;
+  const d=_currentAgentData||{};
+  document.getElementById('ag-edit-name').value=d.name||document.getElementById('ag-profile-name').textContent;
+  document.getElementById('ag-edit-contact').value=d.contact||'';
+  document.getElementById('ag-edit-phone').value=d.phone||'';
+  document.getElementById('ag-edit-country').value=d.country||'';
+  document.getElementById('ag-edit-notes').value=d.notes||'';
   document.getElementById('ag-edit-form').style.display='block';
 }
 async function updateAgent(){
@@ -3359,27 +3425,27 @@ async function loadAgentStatement(agentName){
     const pDocs=pSnap.docs.slice().sort(byDate);
     vDocs.forEach(doc=>{
       const d=doc.data();
-      const debit=parseFloat(d.total)||0;const paid=parseFloat(d.paid)||0;
+      const debit=amountOrZero(d.total)||0;const paid=amountOrZero(d.paid)||0;
       totalDebit+=debit;totalCredit+=paid;idx++;
-      const rl=[d.room1,d.room2,d.room3].filter(r=>r&&r.type&&parseFloat(r.qty||0)>0).map(r=>(r.qty||'')+'x '+(r.type||'')+(r.meal?' '+r.meal:'')+(r.rate?' @SR'+r.rate:'')).join(' / ');
-      rows.push('<tr style="background:#f9f9f9;"><td style="padding:5px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-weight:700;color:#1a3a6b;">'+(d.resNo||'–')+'</td><td style="padding:5px 8px;border:1px solid #ddd;">'+(d.guest||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;">'+(d.hotel||'–')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;">'+(d.arrival||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;">'+(d.departure||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:9.5px;">'+rl+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;">'+debit.toLocaleString()+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;color:#2d8a4e;">'+(paid>0?paid.toLocaleString():'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;color:#555;">'+(paid>0?(d.date||'—'):'—')+'</td></tr>');
+      const rl=[d.room1,d.room2,d.room3].filter(r=>r&&r.type&&amountOrZero(r.qty||0)>0).map(r=>(r.qty||'')+'x '+(r.type||'')+(r.meal?' '+r.meal:'')+(r.rate?' @SR'+r.rate:'')).join(' / ');
+      rows.push('<tr style="background:#f9f9f9;"><td style="padding:5px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-weight:700;color:#1a3a6b;">'+escHtml(d.resNo||'–')+'</td><td style="padding:5px 8px;border:1px solid #ddd;">'+escHtml(d.guest||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;">'+escHtml(d.hotel||'–')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;">'+escHtml(d.arrival||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;">'+escHtml(d.departure||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:9.5px;">'+escHtml(rl)+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;">'+debit.toLocaleString()+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;color:#2d8a4e;">'+(paid>0?paid.toLocaleString():'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;color:#555;">'+(paid>0?escHtml(d.date||'—'):'—')+'</td></tr>');
     });
     sDocs.forEach(doc=>{
       const d=doc.data();
-      const debit=parseFloat(d.amount)||0;const svcPaid=parseFloat(d.paid)||0;
+      const debit=amountOrZero(d.amount)||0;const svcPaid=amountOrZero(d.paid)||0;
       totalDebit+=debit;totalCredit+=svcPaid;idx++;
-      rows.push('<tr style="background:#fff8f0;"><td style="padding:5px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-weight:700;color:#9c27b0;">'+(d.resNo||'–')+'</td><td colspan="5" style="padding:5px 8px;border:1px solid #ddd;color:#c47800;font-weight:700;">'+(d.desc||'Service')+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;">'+debit.toLocaleString()+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;color:#2d8a4e;">'+(svcPaid>0?svcPaid.toLocaleString():'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;color:#555;">'+(svcPaid>0?(d.date||'—'):'—')+'</td></tr>');
+      rows.push('<tr style="background:#fff8f0;"><td style="padding:5px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-weight:700;color:#9c27b0;">'+escHtml(d.resNo||'–')+'</td><td colspan="5" style="padding:5px 8px;border:1px solid #ddd;color:#c47800;font-weight:700;">'+escHtml(d.desc||'Service')+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;">'+debit.toLocaleString()+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;color:#2d8a4e;">'+(svcPaid>0?svcPaid.toLocaleString():'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;color:#555;">'+(svcPaid>0?escHtml(d.date||'—'):'—')+'</td></tr>');
     });
     pDocs.forEach(doc=>{
-      const d=doc.data();const credit=parseFloat(d.amount)||0;totalCredit+=credit;idx++;
-      rows.push('<tr style="background:#edfaf1;"><td style="padding:5px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:5px 8px;border:1px solid #ddd;color:#2d8a4e;font-weight:700;">PMT</td><td colspan="5" style="padding:5px 8px;border:1px solid #ddd;color:#2d8a4e;">'+(d.note||'Payment')+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;color:#888;">—</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;color:#2d8a4e;">'+credit.toLocaleString()+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;display:flex;gap:4px;align-items:center;">'+(d.date||'—')+'<button onclick="printAgentPaymentReceipt(\''+doc.id+'\',\''+credit+'\',\''+encodeURIComponent(d.note||'')+'\',\''+(d.date||'')+'\')" style="margin-left:4px;padding:2px 7px;background:#1a7aaa;color:#fff;border:none;border-radius:3px;font-size:10px;cursor:pointer;">🧾</button><button onclick="editAgentPayment(\''+doc.id+'\',\''+credit+'\',\''+encodeURIComponent(d.note||'')+'\',\''+( d.date||'')+'\',event)" style="margin-left:4px;padding:2px 7px;background:#e87722;color:#fff;border:none;border-radius:3px;font-size:10px;cursor:pointer;">✏️</button><button onclick="deleteAgentPayment(\''+doc.id+'\',event)" style="padding:2px 7px;background:#cc0000;color:#fff;border:none;border-radius:3px;font-size:10px;cursor:pointer;">🗑</button></td></tr>');
+      const d=doc.data();const credit=amountOrZero(d.amount)||0;totalCredit+=credit;idx++;
+      rows.push('<tr style="background:#edfaf1;"><td style="padding:5px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:5px 8px;border:1px solid #ddd;color:#2d8a4e;font-weight:700;">PMT</td><td colspan="5" style="padding:5px 8px;border:1px solid #ddd;color:#2d8a4e;">'+escHtml(d.note||'Payment')+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;color:#888;">—</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;color:#2d8a4e;">'+credit.toLocaleString()+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;display:flex;gap:4px;align-items:center;">'+escHtml(d.date||'—')+'<button onclick="printAgentPaymentReceipt('+jsArg(doc.id)+','+jsArg(credit)+','+jsArg(encodeURIComponent(d.note||''))+','+jsArg(d.date||'')+')" style="margin-left:4px;padding:2px 7px;background:#1a7aaa;color:#fff;border:none;border-radius:3px;font-size:10px;cursor:pointer;">🧾</button><button onclick="editAgentPayment('+jsArg(doc.id)+','+jsArg(credit)+','+jsArg(encodeURIComponent(d.note||''))+','+jsArg(d.date||'')+',event)" style="margin-left:4px;padding:2px 7px;background:#e87722;color:#fff;border:none;border-radius:3px;font-size:10px;cursor:pointer;">✏️</button><button onclick="deleteAgentPayment('+jsArg(doc.id)+',event)" style="padding:2px 7px;background:#cc0000;color:#fff;border:none;border-radius:3px;font-size:10px;cursor:pointer;">🗑</button></td></tr>');
     });
     tbody.innerHTML=rows.length?rows.join(''):'<tr><td colspan="9" style="text-align:center;padding:16px;color:#888;">কোনো entry নেই।</td></tr>';
     const bal=totalDebit-totalCredit;
     document.getElementById('ag-sum-debit').textContent=totalDebit.toLocaleString();
     document.getElementById('ag-sum-credit').textContent=totalCredit.toLocaleString();
     const bEl=document.getElementById('ag-sum-balance');bEl.textContent=bal.toLocaleString();bEl.style.color=bal>0?'#cc0000':bal<0?'#e87722':'#2d8a4e';
-  }catch(e){document.getElementById('ag-stmt-tbody').innerHTML='<tr><td colspan="10" style="color:red;padding:12px;">Error: '+e.message+'</td></tr>';}
+  }catch(e){document.getElementById('ag-stmt-tbody').innerHTML='<tr><td colspan="10" style="color:red;padding:12px;">Error: '+escHtml(e.message)+'</td></tr>';}
 }
 
 async function saveAgentPayment(){
@@ -3387,13 +3453,14 @@ async function saveAgentPayment(){
   const amount=document.getElementById('ag-pay-amount').value.trim();
   const note=document.getElementById('ag-pay-note').value.trim();
   if(!amount){alert('Amount দিন!');return;}
+  if(!validateNonNegativeAmounts([{label:'Amount', value:amount}]))return;
   const btn=document.querySelector('[onclick="saveAgentPayment()"]');
   if(btn){ if(btn.disabled) return; }
   const orig = btn ? btn.textContent : null;
   if(btn){btn.disabled=true;btn.textContent='⏳ Saving...';}
   try{
     await loadFirebase();
-    await firebase.firestore().collection('agentPayments').add({agentId:_currentAgentId,agentName:_currentAgentName,date,amount,note,createdAt:firebase.firestore.FieldValue.serverTimestamp()});
+    await firebase.firestore().collection('agentPayments').add({agentId:_currentAgentId,agentName:_currentAgentName,date,amount:cleanAmount(amount),note,createdAt:firebase.firestore.FieldValue.serverTimestamp()});
     document.getElementById('ag-pay-amount').value='';document.getElementById('ag-pay-note').value='';
     if(btn){btn.textContent='✅ Saved!';btn.style.background='#1a6b3a';setTimeout(()=>{btn.textContent=orig;btn.style.background="#2d8a4e";btn.disabled=false;},3000);}
     loadAgentStatement(_currentAgentName);
@@ -3409,9 +3476,10 @@ async function editAgentPayment(docId, amount, note, date, event){
   const newDate = prompt('Date (YYYY-MM-DD):', date);
   if(newDate===null) return;
   if(!newAmount){alert('Amount দিন!');return;}
+  if(!validateNonNegativeAmounts([{label:'Amount', value:newAmount}]))return;
   try{
     await loadFirebase();
-    await firebase.firestore().collection('agentPayments').doc(docId).update({amount:newAmount,note:newNote,date:newDate});
+    await firebase.firestore().collection('agentPayments').doc(docId).update({amount:cleanAmount(newAmount),note:newNote,date:newDate});
     loadAgentStatement(_currentAgentName);
   }catch(e){alert('Error: '+e.message);}
 }
@@ -3431,7 +3499,7 @@ function printAgentStatement(){
   const tableEl=document.getElementById('ag-stmt-tbody')?.closest('table');if(!tableEl)return;
   const logoSrc=document.querySelector('.p-logo img')?.src||'';
   const _agTitle=(_currentAgentName||'Agent').replace(/[<>&]/g,' ').replace(/\//g,'-');
-  const html='<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+_agTitle+'</title><style>*{margin:0;padding:0;box-sizing:border-box}@page{size:A4 landscape;margin:10mm}body{font-family:Arial,sans-serif;font-size:10px;color:#000;padding:10mm}table{width:100%;border-collapse:collapse}thead tr{background:#1a3a6b;color:#fff}th,td{padding:5px 7px;border:1px solid #ddd}tfoot tr{background:#dde3ed;font-weight:700}button{display:none!important}@media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}</style></head><body>'+(logoSrc?'<img src="'+logoSrc+'" style="width:50px;display:block;margin:0 auto 6px;">':'')+'<div style="text-align:center;font-size:15px;font-weight:700;color:#1a3a6b;margin-bottom:4px;">INSAF TRAVELS & HOTEL MANAGEMENT</div><div style="text-align:center;font-size:11px;border-bottom:1.5px solid #333;padding-bottom:6px;margin-bottom:10px;">Agent Statement — '+(_currentAgentName||'')+'&nbsp;|&nbsp;'+new Date().toLocaleDateString('en-GB')+'</div>'+tableEl.outerHTML+'<div style="margin-top:12px;text-align:center;font-size:10px;color:#666;border-top:1px solid #ccc;padding-top:5px;">www.insaftravelsbd.com &nbsp;|&nbsp; Email : info@insaftravelsbd.com<br>Tel. - (+ 966) 012 579148 &nbsp;&nbsp; Mobile - +8801621471780</div></body></html>';
+  const html='<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+escHtml(_agTitle)+'</title><style>*{margin:0;padding:0;box-sizing:border-box}@page{size:A4 landscape;margin:10mm}body{font-family:Arial,sans-serif;font-size:10px;color:#000;padding:10mm}table{width:100%;border-collapse:collapse}thead tr{background:#1a3a6b;color:#fff}th,td{padding:5px 7px;border:1px solid #ddd}tfoot tr{background:#dde3ed;font-weight:700}button{display:none!important}@media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}</style></head><body>'+(logoSrc?'<img src="'+escHtml(logoSrc)+'" style="width:50px;display:block;margin:0 auto 6px;">':'')+'<div style="text-align:center;font-size:15px;font-weight:700;color:#1a3a6b;margin-bottom:4px;">INSAF TRAVELS & HOTEL MANAGEMENT</div><div style="text-align:center;font-size:11px;border-bottom:1.5px solid #333;padding-bottom:6px;margin-bottom:10px;">Agent Statement — '+escHtml(_currentAgentName||'')+'&nbsp;|&nbsp;'+new Date().toLocaleDateString('en-GB')+'</div>'+tableEl.outerHTML+'<div style="margin-top:12px;text-align:center;font-size:10px;color:#666;border-top:1px solid #ccc;padding-top:5px;">www.insaftravelsbd.com &nbsp;|&nbsp; Email : info@insaftravelsbd.com<br>Tel. - (+ 966) 012 579148 &nbsp;&nbsp; Mobile - +8801621471780</div></body></html>';
   const ifr=document.createElement('iframe');ifr.setAttribute('style','position:fixed;left:0;top:0;width:100%;height:100%;border:0;z-index:99999;background:#fff;');document.body.appendChild(ifr);ifr.contentWindow.document.open();ifr.contentWindow.document.write(html);ifr.contentWindow.document.close();
   var _agPrev=document.title; document.title=_agTitle;
   setTimeout(()=>{ifr.contentWindow.focus();ifr.contentWindow.print();setTimeout(()=>{document.title=_agPrev;ifr.parentNode.removeChild(ifr);},10000);},600);
@@ -3457,8 +3525,8 @@ async function printAgentPaymentReceipt(docId, amount, noteEnc, date){
     }
   }catch(e){ /* offline/error → fallback receiptNo দিয়ে print চলবে, পরে sync হবে */ }
   const displayDate=date?new Date(date).toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'}):new Date().toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});
-  const amtNum=parseFloat(amount)||0;
-  const html='<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+_agTitle+'</title><style>'
+  const amtNum=amountOrZero(amount)||0;
+  const html='<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+escHtml(_agTitle)+'</title><style>'
     +'*{margin:0;padding:0;box-sizing:border-box}'
     +'@page{size:A5 portrait;margin:8mm}'
     +'body{font-family:Arial,sans-serif;color:#000;padding:2mm}'
@@ -3484,15 +3552,15 @@ async function printAgentPaymentReceipt(docId, amount, noteEnc, date){
     +'@media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}'
     +'</style></head><body>'
     +'<div class="top">'
-      +(logoSrc?'<img class="logo-img" src="'+logoSrc+'">':'')
+      +(logoSrc?'<img class="logo-img" src="'+escHtml(logoSrc)+'">':'')
       +'<div class="co-name">INSAF TRAVELS & HOTEL MANAGEMENT</div>'
       +'<div class="co-sub">HAJJ • UMRAH • HOTEL ALLOTMENT</div>'
       +'<div class="co-addr">Sylhet, Bangladesh | www.insaftravelsbd.com</div>'
     +'</div>'
     +'<div class="title-row"><div class="title">MONEY RECEIPT</div></div>'
-    +'<div class="meta-row"><div>Date: <b>'+displayDate+'</b></div><div>Receipt No: <b>'+receiptNo+'</b></div></div>'
-    +'<div class="row"><div class="lbl">Received From</div><div class="val">'+agentName+'</div></div>'
-    +(note?'<div class="row"><div class="lbl">Payment Note</div><div class="val">'+note+'</div></div>':'')
+    +'<div class="meta-row"><div>Date: <b>'+escHtml(displayDate)+'</b></div><div>Receipt No: <b>'+escHtml(receiptNo)+'</b></div></div>'
+    +'<div class="row"><div class="lbl">Received From</div><div class="val">'+escHtml(agentName)+'</div></div>'
+    +(note?'<div class="row"><div class="lbl">Payment Note</div><div class="val">'+escHtml(note)+'</div></div>':'')
     +'<div class="amt-box"><div class="lbl">Amount Received</div><div class="amt">SAR '+amtNum.toLocaleString()+'</div></div>'
     +'<div class="sign-row"><div class="sign">Received By</div><div class="sign">Agent / Authorized Signature</div></div>'
     +'<div class="contact">www.insaftravelsbd.com &nbsp;|&nbsp; Email : info@insaftravelsbd.com<br>Tel. - (+ 966) 012 579148 &nbsp;&nbsp; Mobile - +8801621471780</div>'
@@ -3531,17 +3599,17 @@ async function loadSuppliers(){
       card.className='sup-card';
       card.setAttribute('data-name',(d.name||'').toLowerCase());
       card.style.cssText='padding:12px 14px;border:1px solid #ddd;border-radius:6px;margin-bottom:8px;cursor:pointer;background:#f9f9f9;';
-      card.innerHTML='<div style="font-size:13px;font-weight:700;color:#1a3a6b;">'+d.name+' <span style="font-size:10px;color:#888;font-weight:400;">['+( d.type||'')+']</span></div><div style="font-size:11px;color:#888;margin-top:2px;">'+(d.contact||'')+(d.phone?' · '+d.phone:'')+(d.city?' · '+d.city:'')+'</div>';
+      card.innerHTML='<div style="font-size:13px;font-weight:700;color:#1a3a6b;">'+escHtml(d.name||'')+' <span style="font-size:10px;color:#888;font-weight:400;">['+escHtml(d.type||'')+']</span></div><div style="font-size:11px;color:#888;margin-top:2px;">'+escHtml(d.contact||'')+(d.phone?' · '+escHtml(d.phone):'')+(d.city?' · '+escHtml(d.city):'')+'</div>';
       card.addEventListener('click',()=>openSupplierProfile(doc.id,d));
       card.addEventListener('mouseover',()=>card.style.background='#eef2fb');
       card.addEventListener('mouseout',()=>card.style.background='#f9f9f9');
       list.appendChild(card);
     });
-  }catch(e){list.innerHTML='<div style="color:red;padding:12px;">Error: '+e.message+'</div>';}
+  }catch(e){list.innerHTML='<div style="color:red;padding:12px;">Error: '+escHtml(e.message)+'</div>';}
 }
 
 function openSupplierProfile(docId,d){
-  _currentSupId=docId;_currentSupName=d.name;
+  _currentSupId=docId;_currentSupName=d.name;_currentSupData=d;
   document.getElementById('sup-profile-name').textContent=d.name;
   document.getElementById('sup-profile-info').textContent=(d.type?'['+d.type+'] ':'')+(d.contact||'')+(d.phone?' · '+d.phone:'')+(d.city?' · '+d.city:'')+(d.notes?' | '+d.notes:'');
   document.getElementById('sup-edit-form').style.display='none';
@@ -3551,7 +3619,12 @@ function openSupplierProfile(docId,d){
   navPush({type:'supplierProfile', docId:docId, data:d});
 }
 function editSupplierProfile(){
-  document.getElementById('sup-edit-name').value=document.getElementById('sup-profile-name').textContent;
+  const d=_currentSupData||{};
+  document.getElementById('sup-edit-name').value=d.name||document.getElementById('sup-profile-name').textContent;
+  document.getElementById('sup-edit-contact').value=d.contact||'';
+  document.getElementById('sup-edit-phone').value=d.phone||'';
+  document.getElementById('sup-edit-city').value=d.city||'';
+  document.getElementById('sup-edit-notes').value=d.notes||'';
   document.getElementById('sup-edit-form').style.display='block';
 }
 async function updateSupplier(){
@@ -3599,27 +3672,27 @@ async function loadSupplierStatement(supplierName){
     const pDocs=pSnap.docs.slice().sort(byDate);
     vDocs.forEach(doc=>{
       const d=doc.data();
-      const debit=parseFloat(d.cost)||0;
+      const debit=amountOrZero(d.cost)||0;
       totalDebit+=debit;idx++;
-      const rl=[d.room1,d.room2,d.room3].filter(r=>r&&r.type&&parseFloat(r.qty||0)>0).map(r=>(r.qty||'')+'x '+(r.type||'')+(r.meal?' '+r.meal:'')+(r.rate?' @SR'+r.rate:'')).join(' / ');
-      rows.push('<tr style="background:#f9f9f9;"><td style="padding:5px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:5px 8px;border:1px solid #ddd;color:#c47800;font-weight:700;">'+(d.supResNo||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;">'+(d.guest||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;">'+(d.hotel||'–')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;">'+(d.arrival||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;">'+(d.departure||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:9.5px;">'+rl+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;">'+debit.toLocaleString()+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;color:#888;">—</td><td style="padding:5px 8px;border:1px solid #ddd;color:#888;">—</td></tr>');
+      const rl=[d.room1,d.room2,d.room3].filter(r=>r&&r.type&&amountOrZero(r.qty||0)>0).map(r=>(r.qty||'')+'x '+(r.type||'')+(r.meal?' '+r.meal:'')+(r.rate?' @SR'+r.rate:'')).join(' / ');
+      rows.push('<tr style="background:#f9f9f9;"><td style="padding:5px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:5px 8px;border:1px solid #ddd;color:#c47800;font-weight:700;">'+escHtml(d.supResNo||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;">'+escHtml(d.guest||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;">'+escHtml(d.hotel||'–')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;">'+escHtml(d.arrival||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;">'+escHtml(d.departure||'—')+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:9.5px;">'+escHtml(rl)+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;">'+debit.toLocaleString()+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;color:#888;">—</td><td style="padding:5px 8px;border:1px solid #ddd;color:#888;">—</td></tr>');
     });
     sDocs.forEach(doc=>{
       const d=doc.data();
-      const scost=parseFloat(d.cost)||0;if(scost<=0)return;
+      const scost=amountOrZero(d.cost)||0;if(scost<=0)return;
       totalDebit+=scost;idx++;
-      rows.push('<tr style="background:#fff8f0;"><td style="padding:5px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:5px 8px;border:1px solid #ddd;color:#9c27b0;font-weight:700;">'+(d.resNo||'–')+'</td><td colspan="5" style="padding:5px 8px;border:1px solid #ddd;color:#c47800;font-weight:700;">'+(d.desc||'Service')+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;">'+scost.toLocaleString()+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;color:#888;">—</td><td style="padding:5px 8px;border:1px solid #ddd;color:#888;">—</td></tr>');
+      rows.push('<tr style="background:#fff8f0;"><td style="padding:5px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:5px 8px;border:1px solid #ddd;color:#9c27b0;font-weight:700;">'+escHtml(d.resNo||'–')+'</td><td colspan="5" style="padding:5px 8px;border:1px solid #ddd;color:#c47800;font-weight:700;">'+escHtml(d.desc||'Service')+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;">'+scost.toLocaleString()+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;color:#888;">—</td><td style="padding:5px 8px;border:1px solid #ddd;color:#888;">—</td></tr>');
     });
     pDocs.forEach(doc=>{
-      const d=doc.data();const credit=parseFloat(d.amount)||0;totalCredit+=credit;idx++;
-      rows.push('<tr style="background:#edfaf1;"><td style="padding:5px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:5px 8px;border:1px solid #ddd;color:#2d8a4e;font-weight:700;">PMT</td><td colspan="5" style="padding:5px 8px;border:1px solid #ddd;color:#2d8a4e;">'+(d.note||'Payment')+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;color:#888;">—</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;color:#2d8a4e;">'+credit.toLocaleString()+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;display:flex;gap:4px;align-items:center;">'+(d.date||'—')+'<button onclick="editSupplierPayment(\''+doc.id+'\',\''+credit+'\',\''+encodeURIComponent(d.note||'')+'\',\''+(d.date||'')+'\',event)" style="margin-left:4px;padding:2px 7px;background:#e87722;color:#fff;border:none;border-radius:3px;font-size:10px;cursor:pointer;">✏️</button><button onclick="deleteSupplierPayment(\''+doc.id+'\',event)" style="padding:2px 7px;background:#cc0000;color:#fff;border:none;border-radius:3px;font-size:10px;cursor:pointer;">🗑</button></td></tr>');
+      const d=doc.data();const credit=amountOrZero(d.amount)||0;totalCredit+=credit;idx++;
+      rows.push('<tr style="background:#edfaf1;"><td style="padding:5px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:5px 8px;border:1px solid #ddd;color:#2d8a4e;font-weight:700;">PMT</td><td colspan="5" style="padding:5px 8px;border:1px solid #ddd;color:#2d8a4e;">'+escHtml(d.note||'Payment')+'</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;color:#888;">—</td><td style="padding:5px 8px;border:1px solid #ddd;text-align:right;font-weight:700;color:#2d8a4e;">'+credit.toLocaleString()+'</td><td style="padding:5px 8px;border:1px solid #ddd;font-size:10px;display:flex;gap:4px;align-items:center;">'+escHtml(d.date||'—')+'<button onclick="editSupplierPayment('+jsArg(doc.id)+','+jsArg(credit)+','+jsArg(encodeURIComponent(d.note||''))+','+jsArg(d.date||'')+',event)" style="margin-left:4px;padding:2px 7px;background:#e87722;color:#fff;border:none;border-radius:3px;font-size:10px;cursor:pointer;">✏️</button><button onclick="deleteSupplierPayment('+jsArg(doc.id)+',event)" style="padding:2px 7px;background:#cc0000;color:#fff;border:none;border-radius:3px;font-size:10px;cursor:pointer;">🗑</button></td></tr>');
     });
     tbody.innerHTML=rows.length?rows.join(''):'<tr><td colspan="10" style="text-align:center;padding:16px;color:#888;">কোনো entry নেই।</td></tr>';
     const bal=totalDebit-totalCredit;
     document.getElementById('sup-sum-debit').textContent=totalDebit.toLocaleString();
     document.getElementById('sup-sum-credit').textContent=totalCredit.toLocaleString();
     const bEl=document.getElementById('sup-sum-balance');bEl.textContent=bal.toLocaleString();bEl.style.color=bal>0?'#cc0000':bal<0?'#e87722':'#2d8a4e';
-  }catch(e){document.getElementById('sup-stmt-tbody').innerHTML='<tr><td colspan="10" style="color:red;padding:12px;">Error: '+e.message+'</td></tr>';}
+  }catch(e){document.getElementById('sup-stmt-tbody').innerHTML='<tr><td colspan="10" style="color:red;padding:12px;">Error: '+escHtml(e.message)+'</td></tr>';}
 }
 
 async function saveSupplierPayment(){
@@ -3627,13 +3700,14 @@ async function saveSupplierPayment(){
   const amount=document.getElementById('sup-pay-amount').value.trim();
   const note=document.getElementById('sup-pay-note').value.trim();
   if(!amount){alert('Amount দিন!');return;}
+  if(!validateNonNegativeAmounts([{label:'Amount', value:amount}]))return;
   const btn2=document.querySelector('[onclick="saveSupplierPayment()"]');
   if(btn2){ if(btn2.disabled) return; }
   const orig2 = btn2 ? btn2.textContent : null;
   if(btn2){btn2.disabled=true;btn2.textContent='⏳ Saving...';}
   try{
     await loadFirebase();
-    await firebase.firestore().collection('supplierPayments').add({supplierId:_currentSupId,supplierName:_currentSupName,date,amount,note,createdAt:firebase.firestore.FieldValue.serverTimestamp()});
+    await firebase.firestore().collection('supplierPayments').add({supplierId:_currentSupId,supplierName:_currentSupName,date,amount:cleanAmount(amount),note,createdAt:firebase.firestore.FieldValue.serverTimestamp()});
     document.getElementById('sup-pay-amount').value='';document.getElementById('sup-pay-note').value='';
     if(btn2){btn2.textContent='✅ Saved!';btn2.style.background='#1a6b3a';setTimeout(()=>{btn2.textContent=orig2;btn2.style.background="#2d8a4e";btn2.disabled=false;},3000);}
     loadSupplierStatement(_currentSupName);
@@ -3649,9 +3723,10 @@ async function editSupplierPayment(docId, amount, note, date, event){
   const newDate = prompt('Date (YYYY-MM-DD):', date);
   if(newDate===null) return;
   if(!newAmount){alert('Amount দিন!');return;}
+  if(!validateNonNegativeAmounts([{label:'Amount', value:newAmount}]))return;
   try{
     await loadFirebase();
-    await firebase.firestore().collection('supplierPayments').doc(docId).update({amount:newAmount,note:newNote,date:newDate});
+    await firebase.firestore().collection('supplierPayments').doc(docId).update({amount:cleanAmount(newAmount),note:newNote,date:newDate});
     loadSupplierStatement(_currentSupName);
   }catch(e){alert('Error: '+e.message);}
 }
@@ -3685,7 +3760,7 @@ function printSupplierStatement(){
   const tableEl=document.getElementById('sup-stmt-tbody')?.closest('table');if(!tableEl)return;
   const logoSrc=document.querySelector('.p-logo img')?.src||'';
   const _supTitle=(_currentSupName||'Supplier').replace(/[<>&]/g,' ').replace(/\//g,'-');
-  const html='<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+_supTitle+'</title><style>*{margin:0;padding:0;box-sizing:border-box}@page{size:A4 landscape;margin:10mm}body{font-family:Arial,sans-serif;font-size:10px;color:#000;padding:10mm}table{width:100%;border-collapse:collapse}thead tr{background:#1a3a6b;color:#fff}th,td{padding:5px 7px;border:1px solid #ddd}tfoot tr{background:#dde3ed;font-weight:700}button{display:none!important}@media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}</style></head><body>'+(logoSrc?'<img src="'+logoSrc+'" style="width:50px;display:block;margin:0 auto 6px;">':'')+'<div style="text-align:center;font-size:15px;font-weight:700;color:#1a3a6b;margin-bottom:4px;">INSAF TRAVELS & HOTEL MANAGEMENT</div><div style="text-align:center;font-size:11px;border-bottom:1.5px solid #333;padding-bottom:6px;margin-bottom:10px;">Supplier Statement — '+(_currentSupName||'')+'&nbsp;|&nbsp;'+new Date().toLocaleDateString('en-GB')+'</div>'+tableEl.outerHTML+'<div style="margin-top:12px;text-align:center;font-size:10px;color:#666;border-top:1px solid #ccc;padding-top:5px;">www.insaftravelsbd.com &nbsp;|&nbsp; Email : info@insaftravelsbd.com<br>Tel. - (+ 966) 012 579148 &nbsp;&nbsp; Mobile - +8801621471780</div></body></html>';
+  const html='<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+escHtml(_supTitle)+'</title><style>*{margin:0;padding:0;box-sizing:border-box}@page{size:A4 landscape;margin:10mm}body{font-family:Arial,sans-serif;font-size:10px;color:#000;padding:10mm}table{width:100%;border-collapse:collapse}thead tr{background:#1a3a6b;color:#fff}th,td{padding:5px 7px;border:1px solid #ddd}tfoot tr{background:#dde3ed;font-weight:700}button{display:none!important}@media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}</style></head><body>'+(logoSrc?'<img src="'+escHtml(logoSrc)+'" style="width:50px;display:block;margin:0 auto 6px;">':'')+'<div style="text-align:center;font-size:15px;font-weight:700;color:#1a3a6b;margin-bottom:4px;">INSAF TRAVELS & HOTEL MANAGEMENT</div><div style="text-align:center;font-size:11px;border-bottom:1.5px solid #333;padding-bottom:6px;margin-bottom:10px;">Supplier Statement — '+escHtml(_currentSupName||'')+'&nbsp;|&nbsp;'+new Date().toLocaleDateString('en-GB')+'</div>'+tableEl.outerHTML+'<div style="margin-top:12px;text-align:center;font-size:10px;color:#666;border-top:1px solid #ccc;padding-top:5px;">www.insaftravelsbd.com &nbsp;|&nbsp; Email : info@insaftravelsbd.com<br>Tel. - (+ 966) 012 579148 &nbsp;&nbsp; Mobile - +8801621471780</div></body></html>';
   const ifr=document.createElement('iframe');ifr.setAttribute('style','position:fixed;left:0;top:0;width:100%;height:100%;border:0;z-index:99999;background:#fff;');document.body.appendChild(ifr);ifr.contentWindow.document.open();ifr.contentWindow.document.write(html);ifr.contentWindow.document.close();
   var _supPrev=document.title; document.title=_supTitle;
   setTimeout(()=>{ifr.contentWindow.focus();ifr.contentWindow.print();setTimeout(()=>{document.title=_supPrev;ifr.parentNode.removeChild(ifr);},10000);},600);
@@ -3705,9 +3780,9 @@ async function loadAllAgentStatement(){
     ]);
     const map={};
     agSnap.forEach(doc=>{const nm=(doc.data().name||'').trim();if(nm&&!map[nm])map[nm]={bill:0,collect:0};});
-    vSnap.forEach(doc=>{const d=doc.data();const nm=(d.to||'').trim();if(!nm)return;if(!map[nm])map[nm]={bill:0,collect:0};map[nm].bill+=parseFloat(d.total)||0;map[nm].collect+=parseFloat(d.paid)||0;});
-    sSnap.forEach(doc=>{const d=doc.data();const nm=(d.agent||'').trim();if(!nm)return;if(!map[nm])map[nm]={bill:0,collect:0};map[nm].bill+=parseFloat(d.amount)||0;map[nm].collect+=parseFloat(d.paid)||0;});
-    payAllSnap.forEach(doc=>{const d=doc.data();const nm=(d.agentName||'').trim();if(!nm)return;if(!map[nm])map[nm]={bill:0,collect:0};map[nm].collect+=parseFloat(d.amount)||0;});
+    vSnap.forEach(doc=>{const d=doc.data();const nm=(d.to||'').trim();if(!nm)return;if(!map[nm])map[nm]={bill:0,collect:0};map[nm].bill+=amountOrZero(d.total)||0;map[nm].collect+=amountOrZero(d.paid)||0;});
+    sSnap.forEach(doc=>{const d=doc.data();const nm=(d.agent||'').trim();if(!nm)return;if(!map[nm])map[nm]={bill:0,collect:0};map[nm].bill+=amountOrZero(d.amount)||0;map[nm].collect+=amountOrZero(d.paid)||0;});
+    payAllSnap.forEach(doc=>{const d=doc.data();const nm=(d.agentName||'').trim();if(!nm)return;if(!map[nm])map[nm]={bill:0,collect:0};map[nm].collect+=amountOrZero(d.amount)||0;});
     const names=Object.keys(map).sort((a,b)=>a.localeCompare(b));
     let rows=[],idx=0,gBill=0,gCollect=0,gDue=0;
     names.forEach(nm=>{
@@ -3715,7 +3790,7 @@ async function loadAllAgentStatement(){
       gBill+=bill;gCollect+=collect;gDue+=due;
       const dueColor=due>0?'#cc0000':due<0?'#e87722':'#2d8a4e';
       const dueText=due<0?('Advance '+Math.abs(due).toLocaleString()):due.toLocaleString();
-      rows.push('<tr style="background:'+(idx%2?'#f9f9f9':'#fff')+';"><td style="padding:6px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:6px 8px;border:1px solid #ddd;font-weight:700;color:#1a3a6b;">'+nm+'</td><td style="padding:6px 8px;border:1px solid #ddd;text-align:right;">'+bill.toLocaleString()+'</td><td style="padding:6px 8px;border:1px solid #ddd;text-align:right;color:#2d8a4e;">'+collect.toLocaleString()+'</td><td style="padding:6px 8px;border:1px solid #ddd;text-align:right;font-weight:700;color:'+dueColor+';">'+dueText+'</td></tr>');
+      rows.push('<tr style="background:'+(idx%2?'#f9f9f9':'#fff')+';"><td style="padding:6px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:6px 8px;border:1px solid #ddd;font-weight:700;color:#1a3a6b;">'+escHtml(nm)+'</td><td style="padding:6px 8px;border:1px solid #ddd;text-align:right;">'+bill.toLocaleString()+'</td><td style="padding:6px 8px;border:1px solid #ddd;text-align:right;color:#2d8a4e;">'+collect.toLocaleString()+'</td><td style="padding:6px 8px;border:1px solid #ddd;text-align:right;font-weight:700;color:'+dueColor+';">'+dueText+'</td></tr>');
     });
     tbody.innerHTML=rows.length?rows.join(''):'<tr><td colspan="5" style="text-align:center;padding:16px;color:#888;">কোনো Agent নেই।</td></tr>';
     document.getElementById('ag-allstmt-bill').textContent=gBill.toLocaleString();
@@ -3723,14 +3798,14 @@ async function loadAllAgentStatement(){
     const agDueEl=document.getElementById('ag-allstmt-due');
     agDueEl.textContent=gDue<0?('Advance '+Math.abs(gDue).toLocaleString()):gDue.toLocaleString();
     agDueEl.style.color=gDue<0?'#e87722':'#cc0000';
-  }catch(e){tbody.innerHTML='<tr><td colspan="5" style="color:red;padding:12px;">Error: '+e.message+'</td></tr>';}
+  }catch(e){tbody.innerHTML='<tr><td colspan="5" style="color:red;padding:12px;">Error: '+escHtml(e.message)+'</td></tr>';}
 }
 
 function printAllAgentStatement(){
   const tableEl=document.getElementById('ag-allstmt-tbody')?.closest('table');if(!tableEl)return;
   const logoSrc=document.querySelector('.p-logo img')?.src||'';
   const _title='All Agent Statement';
-  const html='<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+_title+'</title><style>*{margin:0;padding:0;box-sizing:border-box}@page{size:A4 portrait;margin:10mm}body{font-family:Arial,sans-serif;font-size:11px;color:#000;padding:10mm}table{width:100%;border-collapse:collapse}thead tr{background:#1a3a6b;color:#fff}th,td{padding:6px 8px;border:1px solid #ddd}tfoot tr{background:#dde3ed;font-weight:700}button{display:none!important}@media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}</style></head><body>'+(logoSrc?'<img src="'+logoSrc+'" style="width:50px;display:block;margin:0 auto 6px;">':'')+'<div style="text-align:center;font-size:15px;font-weight:700;color:#1a3a6b;margin-bottom:4px;">INSAF TRAVELS & HOTEL MANAGEMENT</div><div style="text-align:center;font-size:11px;border-bottom:1.5px solid #333;padding-bottom:6px;margin-bottom:10px;">All Agent Statement&nbsp;|&nbsp;'+new Date().toLocaleDateString('en-GB')+'</div>'+tableEl.outerHTML+'<div style="margin-top:12px;text-align:center;font-size:10px;color:#666;border-top:1px solid #ccc;padding-top:5px;">www.insaftravelsbd.com &nbsp;|&nbsp; Email : info@insaftravelsbd.com<br>Tel. - (+ 966) 012 579148 &nbsp;&nbsp; Mobile - +8801621471780</div></body></html>';
+  const html='<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+escHtml(_title)+'</title><style>*{margin:0;padding:0;box-sizing:border-box}@page{size:A4 portrait;margin:10mm}body{font-family:Arial,sans-serif;font-size:11px;color:#000;padding:10mm}table{width:100%;border-collapse:collapse}thead tr{background:#1a3a6b;color:#fff}th,td{padding:6px 8px;border:1px solid #ddd}tfoot tr{background:#dde3ed;font-weight:700}button{display:none!important}@media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}</style></head><body>'+(logoSrc?'<img src="'+escHtml(logoSrc)+'" style="width:50px;display:block;margin:0 auto 6px;">':'')+'<div style="text-align:center;font-size:15px;font-weight:700;color:#1a3a6b;margin-bottom:4px;">INSAF TRAVELS & HOTEL MANAGEMENT</div><div style="text-align:center;font-size:11px;border-bottom:1.5px solid #333;padding-bottom:6px;margin-bottom:10px;">All Agent Statement&nbsp;|&nbsp;'+new Date().toLocaleDateString('en-GB')+'</div>'+tableEl.outerHTML+'<div style="margin-top:12px;text-align:center;font-size:10px;color:#666;border-top:1px solid #ccc;padding-top:5px;">www.insaftravelsbd.com &nbsp;|&nbsp; Email : info@insaftravelsbd.com<br>Tel. - (+ 966) 012 579148 &nbsp;&nbsp; Mobile - +8801621471780</div></body></html>';
   const ifr=document.createElement('iframe');ifr.setAttribute('style','position:fixed;left:0;top:0;width:100%;height:100%;border:0;z-index:99999;background:#fff;');document.body.appendChild(ifr);ifr.contentWindow.document.open();ifr.contentWindow.document.write(html);ifr.contentWindow.document.close();
   var _prev=document.title; document.title=_title;
   setTimeout(()=>{ifr.contentWindow.focus();ifr.contentWindow.print();setTimeout(()=>{document.title=_prev;ifr.parentNode.removeChild(ifr);},10000);},600);
@@ -3750,9 +3825,9 @@ async function loadAllSupplierStatement(){
     ]);
     const map={};
     supSnap.forEach(doc=>{const nm=(doc.data().name||'').trim();if(nm&&!map[nm])map[nm]={bill:0,collect:0};});
-    vSnap.forEach(doc=>{const d=doc.data();const nm=(d.supplier||'').trim();if(!nm)return;if(!map[nm])map[nm]={bill:0,collect:0};map[nm].bill+=parseFloat(d.cost)||0;});
-    sSnap.forEach(doc=>{const d=doc.data();const nm=(d.supplier||'').trim();if(!nm)return;if(!map[nm])map[nm]={bill:0,collect:0};map[nm].bill+=parseFloat(d.cost)||0;});
-    payAllSnap.forEach(doc=>{const d=doc.data();const nm=(d.supplierName||'').trim();if(!nm)return;if(!map[nm])map[nm]={bill:0,collect:0};map[nm].collect+=parseFloat(d.amount)||0;});
+    vSnap.forEach(doc=>{const d=doc.data();const nm=(d.supplier||'').trim();if(!nm)return;if(!map[nm])map[nm]={bill:0,collect:0};map[nm].bill+=amountOrZero(d.cost)||0;});
+    sSnap.forEach(doc=>{const d=doc.data();const nm=(d.supplier||'').trim();if(!nm)return;if(!map[nm])map[nm]={bill:0,collect:0};map[nm].bill+=amountOrZero(d.cost)||0;});
+    payAllSnap.forEach(doc=>{const d=doc.data();const nm=(d.supplierName||'').trim();if(!nm)return;if(!map[nm])map[nm]={bill:0,collect:0};map[nm].collect+=amountOrZero(d.amount)||0;});
     const names=Object.keys(map).sort((a,b)=>a.localeCompare(b));
     let rows=[],idx=0,gBill=0,gCollect=0,gDue=0;
     names.forEach(nm=>{
@@ -3760,7 +3835,7 @@ async function loadAllSupplierStatement(){
       gBill+=bill;gCollect+=collect;gDue+=due;
       const dueColor=due>0?'#cc0000':due<0?'#e87722':'#2d8a4e';
       const dueText=due<0?('Advance '+Math.abs(due).toLocaleString()):due.toLocaleString();
-      rows.push('<tr style="background:'+(idx%2?'#f9f9f9':'#fff')+';"><td style="padding:6px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:6px 8px;border:1px solid #ddd;font-weight:700;color:#1a3a6b;">'+nm+'</td><td style="padding:6px 8px;border:1px solid #ddd;text-align:right;">'+bill.toLocaleString()+'</td><td style="padding:6px 8px;border:1px solid #ddd;text-align:right;color:#2d8a4e;">'+collect.toLocaleString()+'</td><td style="padding:6px 8px;border:1px solid #ddd;text-align:right;font-weight:700;color:'+dueColor+';">'+dueText+'</td></tr>');
+      rows.push('<tr style="background:'+(idx%2?'#f9f9f9':'#fff')+';"><td style="padding:6px 8px;border:1px solid #ddd;text-align:center;">'+idx+'</td><td style="padding:6px 8px;border:1px solid #ddd;font-weight:700;color:#1a3a6b;">'+escHtml(nm)+'</td><td style="padding:6px 8px;border:1px solid #ddd;text-align:right;">'+bill.toLocaleString()+'</td><td style="padding:6px 8px;border:1px solid #ddd;text-align:right;color:#2d8a4e;">'+collect.toLocaleString()+'</td><td style="padding:6px 8px;border:1px solid #ddd;text-align:right;font-weight:700;color:'+dueColor+';">'+dueText+'</td></tr>');
     });
     tbody.innerHTML=rows.length?rows.join(''):'<tr><td colspan="5" style="text-align:center;padding:16px;color:#888;">কোনো Supplier নেই।</td></tr>';
     document.getElementById('sup-allstmt-bill').textContent=gBill.toLocaleString();
@@ -3768,14 +3843,14 @@ async function loadAllSupplierStatement(){
     const supDueEl=document.getElementById('sup-allstmt-due');
     supDueEl.textContent=gDue<0?('Advance '+Math.abs(gDue).toLocaleString()):gDue.toLocaleString();
     supDueEl.style.color=gDue<0?'#e87722':'#cc0000';
-  }catch(e){tbody.innerHTML='<tr><td colspan="5" style="color:red;padding:12px;">Error: '+e.message+'</td></tr>';}
+  }catch(e){tbody.innerHTML='<tr><td colspan="5" style="color:red;padding:12px;">Error: '+escHtml(e.message)+'</td></tr>';}
 }
 
 function printAllSupplierStatement(){
   const tableEl=document.getElementById('sup-allstmt-tbody')?.closest('table');if(!tableEl)return;
   const logoSrc=document.querySelector('.p-logo img')?.src||'';
   const _title='All Supplier Statement';
-  const html='<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+_title+'</title><style>*{margin:0;padding:0;box-sizing:border-box}@page{size:A4 portrait;margin:10mm}body{font-family:Arial,sans-serif;font-size:11px;color:#000;padding:10mm}table{width:100%;border-collapse:collapse}thead tr{background:#1a3a6b;color:#fff}th,td{padding:6px 8px;border:1px solid #ddd}tfoot tr{background:#dde3ed;font-weight:700}button{display:none!important}@media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}</style></head><body>'+(logoSrc?'<img src="'+logoSrc+'" style="width:50px;display:block;margin:0 auto 6px;">':'')+'<div style="text-align:center;font-size:15px;font-weight:700;color:#1a3a6b;margin-bottom:4px;">INSAF TRAVELS & HOTEL MANAGEMENT</div><div style="text-align:center;font-size:11px;border-bottom:1.5px solid #333;padding-bottom:6px;margin-bottom:10px;">All Supplier Statement&nbsp;|&nbsp;'+new Date().toLocaleDateString('en-GB')+'</div>'+tableEl.outerHTML+'<div style="margin-top:12px;text-align:center;font-size:10px;color:#666;border-top:1px solid #ccc;padding-top:5px;">www.insaftravelsbd.com &nbsp;|&nbsp; Email : info@insaftravelsbd.com<br>Tel. - (+ 966) 012 579148 &nbsp;&nbsp; Mobile - +8801621471780</div></body></html>';
+  const html='<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+escHtml(_title)+'</title><style>*{margin:0;padding:0;box-sizing:border-box}@page{size:A4 portrait;margin:10mm}body{font-family:Arial,sans-serif;font-size:11px;color:#000;padding:10mm}table{width:100%;border-collapse:collapse}thead tr{background:#1a3a6b;color:#fff}th,td{padding:6px 8px;border:1px solid #ddd}tfoot tr{background:#dde3ed;font-weight:700}button{display:none!important}@media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}</style></head><body>'+(logoSrc?'<img src="'+escHtml(logoSrc)+'" style="width:50px;display:block;margin:0 auto 6px;">':'')+'<div style="text-align:center;font-size:15px;font-weight:700;color:#1a3a6b;margin-bottom:4px;">INSAF TRAVELS & HOTEL MANAGEMENT</div><div style="text-align:center;font-size:11px;border-bottom:1.5px solid #333;padding-bottom:6px;margin-bottom:10px;">All Supplier Statement&nbsp;|&nbsp;'+new Date().toLocaleDateString('en-GB')+'</div>'+tableEl.outerHTML+'<div style="margin-top:12px;text-align:center;font-size:10px;color:#666;border-top:1px solid #ccc;padding-top:5px;">www.insaftravelsbd.com &nbsp;|&nbsp; Email : info@insaftravelsbd.com<br>Tel. - (+ 966) 012 579148 &nbsp;&nbsp; Mobile - +8801621471780</div></body></html>';
   const ifr=document.createElement('iframe');ifr.setAttribute('style','position:fixed;left:0;top:0;width:100%;height:100%;border:0;z-index:99999;background:#fff;');document.body.appendChild(ifr);ifr.contentWindow.document.open();ifr.contentWindow.document.write(html);ifr.contentWindow.document.close();
   var _prev2=document.title; document.title=_title;
   setTimeout(()=>{ifr.contentWindow.focus();ifr.contentWindow.print();setTimeout(()=>{document.title=_prev2;ifr.parentNode.removeChild(ifr);},10000);},600);
